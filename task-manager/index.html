@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Administrador de Tareas</title>
+
+    <link rel="stylesheet"
+    href="styles.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Administrador de Tareas</h1>
+
+        <!-- FORMULARIO -->
+
+        <div class="formulario">
+
+            <input
+            type="text"
+            id="titulo"
+            placeholder="Título de la tarea">
+
+            <textarea
+            id="descripcion"
+            placeholder="Descripción de la tarea"></textarea>
+
+            <button id="btnAgregar">
+
+                Agregar tarea
+
+            </button>
+
+            <!-- MENSAJES DE ERROR -->
+
+            <p id="mensajeError"></p>
+
+            <!-- CONTADOR -->
+
+            <h3 id="contador">
+
+                Tareas: 0
+
+            </h3>
+
+        </div>
+
+        <!-- LISTA DE TAREAS -->
+
+        <div id="listaTareas"></div>
+
+    </div>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
