@@ -17,9 +17,9 @@ body {
 	background: radial-gradient(circle at top, #e8f2ff 0%, #f4f7fb 40%, #f9fbff 100%);
 }
 
-.main-container {
+.main-container { 
 	width: 400px;
-	background: #fff;
+	background: #ffd4d4;
 	padding: 20px;
 	border-radius: 8px;
 	box-shadow: 0 4px 6px rgba(22, 21, 21, 0.1);
@@ -57,7 +57,7 @@ form {
 
 .task-item .task-content p {
 	margin: 0;
-	color: #727272;
+	color: #555;
 	font-size: 12px;
 
 }
